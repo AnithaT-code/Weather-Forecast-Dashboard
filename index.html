@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="Anitha" />
+    <meta name="description" content="Weather Report" />
+    <meta name="keyword" content="HTML CSS JAVASCRIPT" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="input-container">
+        <div class="input">
+          <div class="input-group">
+            <input type="text" id="city" placeholder="Enter City Name" />
+            <select class="converter" id="converter">
+              <option>°C</option>
+              <option>°F</option>
+            </select>
+            <i class="fa fa-search"></i>
+          </div>
+          <select id="recentCities">
+            <option value="">Select a City</option>
+          </select>
+          <div class="para">
+            <p>or</p>
+          </div>
+          <div class="currentLocation">
+            <button class="btn">Use Current Location</button>
+          </div>
+          <div class="cityname"></div>
+          <div class="icon"></div>
+          <div class="temperature"></div>
+          <div class="feelslike"></div>
+          <div class="description"></div>
+          <div class="date"></div>
+        </div>
+      </div>
+      <div class="output">
+        <h2 class="heading1">Today's Weather</h2>
+        <div class="highlights">
+          <div class="clouds">
+            Clouds
+            <i class="fa-solid fa-cloud"></i>
+            <p id="cloudvalue"></p>
+          </div>
+          <div class="wind">
+            Wind Speed
+            <i class="fa-solid fa-wind"></i>
+            <p id="windvalue"></p>
+          </div>
+          <div class="sunrise">
+            Sunrise
+            <i class="fa-solid fa-sun"></i>
+            <p id="sunrisevalue"></p>
+          </div>
+          <div class="sunset">
+            Sunset
+            <i class="fa-regular fa-sun"></i>
+            <p id="sunsetvalue"></p>
+          </div>
+          <div class="humidity">
+            Humidity
+            <i class="fa-solid fa-droplet"></i>
+            <p id="humidityvalue"></p>
+          </div>
+        </div>
+        <h2 class="heading2">Five Days Forecast</h2>
+        <div class="forecast"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

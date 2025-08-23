@@ -1,0 +1,245 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+
+body {
+  height: 100vh;
+  background-color: white;
+}
+.input-container {
+  padding: 10px;
+}
+
+.input {
+  inset: 0;
+  padding: 20px;
+  width: 100%;
+  background-color: skyblue;
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  box-shadow: 3px 3px 5px rgb(55, 55, 55);
+}
+
+.input-group input {
+  width: 360px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 20px;
+  background-color: white;
+  text-transform: capitalize;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.input-group .converter {
+  position: absolute;
+  right: 45px;
+  outline: none;
+  border: none;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.fa-search {
+  position: absolute;
+  right: 15px;
+  cursor: pointer;
+}
+
+#recentCities {
+  display: none;
+  width: 300px;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 20px;
+  background-color: white;
+  margin: auto;
+  margin-top: 30px;
+}
+
+.para {
+  font-size: 20px;
+  text-align: center;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.currentLocation {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.btn {
+  width: 300px;
+  margin: auto;
+  outline: none;
+  border: none;
+  border-radius: 10px;
+  padding: 5px;
+  font-size: 20px;
+  background-color: blanchedalmond;
+  cursor: pointer;
+}
+
+.input .cityname {
+  font-size: 40px;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.icon {
+  width: 100px;
+  height: 100px;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: block;
+  margin: auto;
+}
+
+.temperature {
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+  padding: 10px;
+}
+
+.feelslike {
+  font-size: 20px;
+  text-align: center;
+  padding: 10px;
+}
+
+.description {
+  font-size: 20px;
+  text-align: center;
+  padding: 10px;
+}
+
+.date {
+  font-size: 25px;
+  text-align: center;
+  padding: 10px;
+  font-weight: 700;
+}
+
+.highlights,
+.forecast {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 30px;
+  row-gap: 15px;
+  font-size: 20px;
+}
+.highlights div,
+.forecast div {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  margin: 5px 20px 0px 20px;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #76d5e9;
+  box-shadow: 3px 3px 5px rgb(55, 55, 55);
+  font-weight: 500;
+}
+
+.forecast div {
+  background-color: skyblue;
+  padding: 15px;
+}
+.highlights i {
+  font-size: 40px;
+}
+
+.highlights p {
+  font-size: 28px;
+}
+
+.heading1 {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 30px;
+}
+
+.heading2 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 30px;
+}
+
+.highlights span {
+  font-size: 20px;
+}
+
+.forecast img {
+  margin: auto;
+}
+
+.description {
+  font-size: 25px;
+}
+
+.fa-cloud {
+  color: white;
+}
+.fa-wind {
+  color: rgb(51, 51, 242);
+}
+.fa-sun {
+  color: #f19203;
+}
+.fa-droplet {
+  color: #296abf;
+}
+
+@media (min-width: 1000px) and (max-width: 1800px) {
+  .highlights div,
+  .forecast div {
+    width: 400px;
+    height: 300px;
+  }
+}
+
+@media (min-width: 900px) {
+  .input-container {
+    padding: 35px;
+  }
+}
+
+@media (min-width: 1100px) {
+  .input-container {
+    padding: 50px;
+    padding-bottom: 50px;
+  }
+}
+@media (max-width: 400px) {
+  .input-group input {
+    width: 330px;
+  }
+}
+
+@media (max-width: 360px) {
+  .input-group input {
+    width: 300px;
+  }
+}
